@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-SUB="aptv"
+SUB="xxx"
 D="ghe"
 T="com"
 HOST="${SUB}.${D}.${T}"
